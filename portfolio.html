@@ -12,11 +12,16 @@
 
         <!-- ملف التنسيق الموحد عالي التباين (Obsidian Onyx) -->
         <link href="css/style.css" rel="stylesheet" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer" />
         <style>
             /* ==========================================================================
        THEATRICAL EXHIBITION SPACE - PORTFOLIO STYLES (COMPACT HIGH-CONTRAST)
        ========================================================================== */
-            @import url("https://googleapis.com");
+            @import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Condensed:wght@300;400;700&display=swap");
 
             :root {
                 --bg-obsidian: #040405; /* أسود ملكي فخم وعميق جداً لراحة العين */
@@ -538,6 +543,23 @@
                 border-color: #333333;
             }
 
+            /* 🛡️ ShieldNet Platform — هوية المنصة: كحلي ملكي + أبيض + خط ذهبي علوي (الذهبي رفيع فقط ليبقى مختلفًا عن كارت Judgment) */
+            .shieldnet-style {
+                background: linear-gradient(160deg, #0b1d3a 0%, #0f2b46 100%);
+                border-color: rgba(159, 182, 209, 0.22);
+                border-top: 3px solid #d4af37;
+            }
+            .shieldnet-style h4 {
+                color: #f8fafc;
+            }
+            .shieldnet-style p {
+                color: #9fb6d1;
+            }
+            .shieldnet-style:hover {
+                box-shadow: 0 20px 40px rgba(212, 175, 55, 0.18);
+                border-color: #d4af37;
+            }
+
             /* ⚖️ 8. كارت لعبة Judgment — محكمة الأدوار (ألوان اللعبة: كحلي قاتم + ذهبي + كريمي) */
             .judgment-style {
                 background: #101820;
@@ -694,7 +716,6 @@
         </main>
 
         <!-- 📚 استدعاء المكتبات وجافا سكريبت الخاص بالمعرض -->
-        <script src="https://fontawesome.com" crossorigin="anonymous"></script>
         <script>
             // دالة جلب المشاريع ديناميكياً وتلوين الكروت بستايل هندسي فاخر
             async function loadExhibitionProjects() {

@@ -1,5 +1,13 @@
 [
     {
+        "title": "ShieldNet Platform",
+        "description": "Click here to preview the project",
+        "link": "https://shieldnet-two.vercel.app/",
+        "image": "img/net.jpeg",
+        "icon": "fa-solid fa-arrow-up-right-from-square",
+        "class": "shieldnet-style"
+    },
+    {
         "title": "Court of Roles",
         "description": "Click here to preview the project (MOBILE ONLY)",
         "link": "https://judgment-lyart.vercel.app",
