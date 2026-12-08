@@ -1,13 +1,5 @@
 [
     {
-        "title": "cairo shelter",
-        "description": "Click here to preview the project",
-        "link": "https://dog-sheltercairo.vercel.app",
-        "image": "img/dog.png",
-        "icon": "fa-solid fa-arrow-up-right-from-square",
-        "class": "shelter-style"
-    },
-    {
         "title": "ShieldNet Platform",
         "description": "Click here to preview the project",
         "link": "https://shieldnet-two.vercel.app/",
