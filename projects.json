@@ -1,5 +1,13 @@
 [
     {
+        "title": "Optic GymOS",
+        "description": "Click here to preview the project",
+        "link": "https://gymos-0ptic.vercel.app/",
+        "image": "img/gym.png",
+        "icon": "fa-solid fa-arrow-up-right-from-square",
+        "class": "gymos-style"
+    },
+    {
         "title": "ShieldNet Platform",
         "description": "Click here to preview the project",
         "link": "https://shieldnet-two.vercel.app/",
