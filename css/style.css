@@ -596,6 +596,15 @@ body.loaded main {
     color: #1572b6;
 }
 
+/* Additional Identity skill cards */
+.node-pill:hover { border-color: #539e43; box-shadow: 0 10px 25px rgba(83, 158, 67, 0.1); }
+.node-pill:hover i, .node-pill:hover span { color: #539e43; }
+.supabase-pill:hover { border-color: #3ecf8e; box-shadow: 0 10px 25px rgba(62, 207, 142, 0.1); }
+.supabase-pill:hover i, .supabase-pill:hover span { color: #3ecf8e; }
+.authentication-pill:hover, .api-pill:hover { border-color: var(--accent-gold-bright); box-shadow: 0 10px 25px rgba(219, 184, 140, 0.1); }
+.authentication-pill:hover i, .authentication-pill:hover span,
+.api-pill:hover i, .api-pill:hover span { color: var(--accent-gold-bright); }
+
 .js-pill:hover {
     border-color: #f7df1e;
     box-shadow: 0 10px 25px rgba(247, 223, 30, 0.08);
